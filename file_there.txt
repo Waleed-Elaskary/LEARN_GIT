@@ -1,0 +1,2 @@
+Third file TEXT some text
+One more line in file 3
